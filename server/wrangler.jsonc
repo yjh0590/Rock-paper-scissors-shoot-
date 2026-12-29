@@ -1,0 +1,7 @@
+{
+  "name": "rps-chain",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "durable_objects": { "bindings": [{ "name": "CHAIN", "class_name": "Chain" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Chain"] }]
+}
